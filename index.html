@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEU Room Finder</title>
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="./styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <!-- Section: Navbar -->
+  <header>
+    <div class="header">
+      <div class="logo">🏫 SEU<span>Room</span></div>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Enter room number…" autocomplete="off">
+        <button class="locate-btn" onclick="locateRoom()">Find Room</button>
+        <div class="sd" id="sd"></div>
+      </div>
+      <button class="theme-btn" id="themeBtn">🌙 Dark</button>
+    </div>
+  </header>
+  <main>
+    <div class="tabs" id="tabs"></div>
+    <div id="sections"></div>
+    <div class="legend">
+      <div class="leg"><div class="leg-dot" style="background:#3B82F6"></div>Class Room</div>
+      <div class="leg"><div class="leg-dot" style="background:#8B5CF6"></div>Hall Room</div>
+      <div class="leg"><div class="leg-dot" style="background:#6d4c41"></div>Office / Faculty Room</div>
+      <div class="leg"><div class="leg-dot" style="background:#F59E0B"></div>Lift</div>
+      <div class="leg"><div class="leg-dot" style="background:#10B981"></div>Toilet</div>
+      <div class="leg"><div class="leg-dot" style="background:#8c8c8c"></div>Wall / Stair</div>
+      <div class="leg"><div class="leg-dot" style="background:red"></div>Highlighted</div>
+    </div>
+    <div class="ov" id="ov">
+          <div class="pop">
+            <button class="pop-close" onclick="closePop()">✕</button>
+            <div id="popC"></div>
+          </div>
+    </div>
+  </main>
+  <script src="./script/index.js"></script>
+</body>
+</html>
