@@ -6,10 +6,10 @@
   --surface: #f5f5f5;
   --text: #111;
   --border: #ddd;
-  --class: #3B82F6;    /* Classroom  */
-  --hall: #8B5CF6;     /* Hall Room  */
-  --lift: #F59E0B;     /* Lift       */
-  --toilet: #10B981;   /* Toilet     */
+  --class: #3B82F6;  
+  --hall: #8B5CF6;  
+  --lift: #F59E0B; 
+  --toilet: #10B981;   
   --wall: #8c8c8c;
   --special: #6d4c41;
   --library: #2e9e6f;
@@ -53,7 +53,7 @@ body {
   color: var(--text);
   white-space: nowrap;
 }
-.logo span { color: #3B82F6; }
+.logo span { color: orangered; }
 
 #searchInput {
   padding: 7px 12px;
@@ -66,12 +66,12 @@ body {
   outline: none;
   font-family: 'Inter', sans-serif;
 }
-#searchInput:focus { border-color: #3B82F6; }
+#searchInput:focus { border-color: orangered; }
 #searchInput::placeholder { color: #999; }
 
 .locate-btn {
   padding: 7px 14px;
-  background: #3B82F6;
+  background: orangered;
   color: #fff;
   border: none;
   border-radius: 6px;
@@ -81,7 +81,7 @@ body {
   white-space: nowrap;
   transition: background .2s;
 }
-.locate-btn:hover { background: #2563EB; }
+.locate-btn:hover { background: orangered; }
 
 .theme-btn {
   margin-left: auto;
@@ -132,7 +132,7 @@ body {
 }
 .sd-item:last-child { border: none; }
 .sd-item:hover { background: var(--bg); }
-.sd-num { font-weight: 700; color: #3B82F6; min-width: 44px; }
+.sd-num { font-weight: 700; color: orangered; min-width: 44px; }
 .sd-fl { font-size: 11px; color: #888; }
 .sd-none { padding: 12px; text-align: center; color: #888; font-size: 13px; }
 
@@ -160,17 +160,17 @@ body {
 }
 .tab-btn:hover {
   background: #EFF6FF;
-  border-color: #3B82F6;
-  color: #1D4ED8;
+  border-color: orangered;
+  color: orangered;
 }
 .tab-btn.active {
-  background: #3B82F6;
+  background: orangered;
   color: #fff;
-  border-color: #3B82F6;
+  border-color: orangered;
 }
 [data-theme="dark"] .tab-btn:hover {
-  background: #1e3a5f;
-  color: #93C5FD;
+  background: orangered;
+  color: #fff;
 }
 
 /* ── FLOOR SECTIONS ── */
