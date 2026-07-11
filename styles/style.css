@@ -53,7 +53,7 @@ body {
   color: var(--text);
   white-space: nowrap;
 }
-.logo span { color: orangered; }
+.logo span { color: #2e9e6f; }
 
 #searchInput {
   padding: 7px 12px;
@@ -66,12 +66,12 @@ body {
   outline: none;
   font-family: 'Inter', sans-serif;
 }
-#searchInput:focus { border-color: orangered; }
+#searchInput:focus { border: 1.5px solid #2e9e6f; }
 #searchInput::placeholder { color: #999; }
 
 .locate-btn {
   padding: 7px 14px;
-  background: orangered;
+  background: #2e9e6f;
   color: #fff;
   border: none;
   border-radius: 6px;
@@ -81,7 +81,7 @@ body {
   white-space: nowrap;
   transition: background .2s;
 }
-.locate-btn:hover { background: orangered; }
+.locate-btn:hover { background: #2e9e6f; }
 
 .theme-btn {
   margin-left: auto;
@@ -132,7 +132,7 @@ body {
 }
 .sd-item:last-child { border: none; }
 .sd-item:hover { background: var(--bg); }
-.sd-num { font-weight: 700; color: orangered; min-width: 44px; }
+.sd-num { font-weight: 700; color: #2e9e6f; min-width: 44px; }
 .sd-fl { font-size: 11px; color: #888; }
 .sd-none { padding: 12px; text-align: center; color: #888; font-size: 13px; }
 
@@ -160,16 +160,16 @@ body {
 }
 .tab-btn:hover {
   background: #EFF6FF;
-  border-color: orangered;
-  color: orangered;
+  border-color: #2e9e6f;
+  color: #2e9e6f;
 }
 .tab-btn.active {
-  background: orangered;
+  background: #2e9e6f;
   color: #fff;
-  border-color: orangered;
+  border-color: #2e9e6f;
 }
 [data-theme="dark"] .tab-btn:hover {
-  background: orangered;
+  background: #2e9e6f;
   color: #fff;
 }
 
